@@ -1,0 +1,30 @@
+# ================================================================
+# FlexiLight
+# ================================================================
+
+
+# PlatformIO build files
+.pio/
+
+# Local release artifacts
+releases/
+
+
+# VS Code local settings
+.vscode/
+
+
+# Local WiFi credentials
+include/wlan_secrets.h
+
+
+
+# Python cache
+__pycache__/
+*.pyc
+
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

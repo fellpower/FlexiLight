@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title description">
+  <title id="title">FlexiLight — RGB Machine Status Lighting</title>
+  <desc id="description">FLEXILIGHT wordmark, RGB MACHINE STATUS LIGHTING FOR grblHAL, the slogan See what’s running, and a compact row of colored LED indicators on a dark graphite background.</desc>
+  <defs>
+    <linearGradient id="rgb-wordmark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#008cff"/>
+      <stop offset="0.17" stop-color="#00eaff"/>
+      <stop offset="0.34" stop-color="#00ff77"/>
+      <stop offset="0.5" stop-color="#f5ff00"/>
+      <stop offset="0.67" stop-color="#ff8a00"/>
+      <stop offset="0.84" stop-color="#ff0044"/>
+      <stop offset="1" stop-color="#f000ff"/>
+    </linearGradient>
+    <linearGradient id="blue-divider" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#62b5ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#62b5ff"/>
+      <stop offset="1" stop-color="#62b5ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171b20"/>
+      <stop offset="1" stop-color="#101316"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="238" rx="10" fill="url(#panel)" stroke="#29333c" stroke-width="2"/>
+  <path d="M11 2 H1189" stroke="#55aaff" stroke-width="3"/>
+
+  <text x="48" y="132" fill="url(#rgb-wordmark)" font-family="Arial, Helvetica, sans-serif" font-size="54" font-style="italic" font-weight="900" letter-spacing="4" textLength="326" lengthAdjust="spacingAndGlyphs">FLEXILIGHT</text>
+  <rect x="397" y="77" width="2" height="78" fill="url(#blue-divider)"/>
+
+  <text x="430" y="105" fill="#dce6ee" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="750" letter-spacing="1.7">RGB MACHINE STATUS LIGHTING FOR grblHAL</text>
+  <text x="430" y="143" fill="#8f9eaa" font-family="Arial, Helvetica, sans-serif" font-size="18">See what’s running.</text>
+
+  <g aria-label="RGB LED indicators">
+    <rect x="1043" y="91" width="120" height="58" rx="9" fill="#0d1012" stroke="#2b343c"/>
+    <rect x="1054" y="105" width="8" height="30" rx="4" fill="#438fd0"/>
+    <rect x="1071" y="105" width="8" height="30" rx="4" fill="#db5e61"/>
+    <rect x="1088" y="105" width="8" height="30" rx="4" fill="#d9b443"/>
+    <rect x="1105" y="105" width="8" height="30" rx="4" fill="#70bd71"/>
+    <rect x="1122" y="105" width="8" height="30" rx="4" fill="#438fd0"/>
+    <rect x="1139" y="105" width="8" height="30" rx="4" fill="#a876d1"/>
+  </g>
+</svg>
